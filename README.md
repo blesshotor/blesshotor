@@ -2,7 +2,7 @@
 
 # Bless Hotor
 
-### Fraud ML & Data Engineering Leader · AI Expert Developer
+### Billing, Fraud ML & Data Engineering Leader · AI Expert Developer
 #### Data Assurance × Advanced Analytics × Payments
 
 *I make enterprise data trustworthy, intelligent, and fraud-proof.*
